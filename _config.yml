@@ -88,6 +88,8 @@ publication_category:
     title: 'Discussion papers'
   notes:
     title: 'Policy notes and briefs'
+  magazines:
+    title: 'Magazine articles'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
