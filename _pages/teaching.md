@@ -10,6 +10,7 @@ author_profile: true
 Graduate
 ------
 * Econ 201 (Macroeconomic Theory I)
+* Econ 203 (Macroeconomic Theory II)
 
 Undergraduate
 ------
